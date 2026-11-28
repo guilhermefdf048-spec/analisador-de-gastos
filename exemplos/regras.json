@@ -1,0 +1,12 @@
+{
+  "Alimentação": ["ifood", "restaurante", "padaria", "pizzaria", "burger"],
+  "Mercado": ["supermercado", "atacadao", "condor"],
+  "Transporte": ["uber", "posto", "estacionamento"],
+  "Assinaturas": ["netflix", "spotify"],
+  "Saúde": ["farmacia", "drogaria", "academia"],
+  "Moradia": ["aluguel", "copel", "vivo"],
+  "Lazer": ["cinema", "steam", "show"],
+  "Compras": ["amazon", "shopee", "mercado livre", "renner"],
+  "Educação": ["udemy", "curso"],
+  "Renda": ["salario", "pix recebido", "freela"]
+}
